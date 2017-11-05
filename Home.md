@@ -73,3 +73,14 @@ Mike's TODOs
     * SmallIP: r1089
  1. Miscellaneous bug fix and improvement : r880:881, r884:901, r903:909, r914, r921:925, r928, r929, r931, r934:937, r939:942, r961, r965, r968, r969, r974, r1014, r1015, r1017:1029, r1031, r1033
  1. Add support for Gurobi
+
+//Wish List From Matt
+= DECOMP Wish List =
+ * parallelize multiple-polytope pricing
+ * hook into a modelling language - ampl or gmpl
+ 
+== Applications ==
+ * remove any dependence on boost - use CGC for graph stuff?
+
+=== TSP ===
+ * make concorde dependence optional 
